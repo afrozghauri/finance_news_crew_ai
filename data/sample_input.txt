@@ -1,0 +1,10 @@
+Sample topics to test the Finance News Analysis Assistant:
+
+1. Apple Inc. AAPL
+2. Tesla stock TSLA
+3. Federal Reserve interest rate decision
+4. NVIDIA earnings report
+5. Bitcoin cryptocurrency market
+6. Amazon AWS cloud revenue
+7. Oil prices OPEC
+8. Microsoft Activision acquisition
